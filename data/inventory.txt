@@ -1,0 +1,50 @@
+Samsung Galaxy A14,Smartphone,150.00,220.00,6
+iPhone 13,Smartphone,620.00,780.00,9
+Xiaomi Redmi Note 12,Smartphone,180.00,260.00,19
+Lenovo IdeaPad 3,Laptop,420.00,550.00,0
+HP Pavilion 15,Laptop,520.00,680.00,3
+Dell Inspiron 14,Laptop,500.00,650.00,6
+ASUS TUF Gaming F15,Laptop,820.00,990.00,3
+Apple MacBook Air M1,Laptop,850.00,1050.00,3
+Samsung 24" Monitor,Monitor,110.00,160.00,13
+LG 27" IPS Monitor,Monitor,180.00,250.00,10
+Logitech Wireless Mouse,Accessories,12.00,25.00,50
+Logitech Mechanical Keyboard,Accessories,55.00,90.00,20
+HP USB Keyboard, Accessories,8.00,18.00,40
+Apple AirPods 2nd Gen,Audio,95.00,150.00,18
+Sony WH-1000XM4 Headphones,Audio,220.00,320.00,6
+JBL Flip 6 Speaker,Audio,90.00,140.00,14
+Samsung Galaxy Watch 4,Wearables,160.00,230.00,12
+Xiaomi Mi Band 7,Wearables,35.00,65.00,30
+Canon EOS 2000D,Camera,380.00,520.00,5
+Nikon D3500,Camera,400.00,560.00,4
+Logitech C920 Webcam,Accessories,65.00,100.00,16
+TP-Link Archer C6 Router,Networking,35.00,60.00,25
+TP-Link WiFi Extender,Networking,25.00,45.00,20
+Seagate 1TB External HDD,Storage,45.00,75.00,22
+Samsung 1TB SSD,Storage,80.00,120.00,15
+Kingston 32GB USB Flash Drive,Storage,6.00,15.00,60
+SanDisk 128GB SD Card,Storage,18.00,35.00,40
+Anker Power Bank 20000mAh,Accessories,28.00,55.00,25
+Apple 20W USB-C Charger,Accessories,18.00,35.00,28
+Samsung Fast Charger,Accessories,15.00,30.00,35
+HDMI Cable 2m,Accessories,4.00,10.00,80
+USB-C Charging Cable,Accessories,5.00,12.00,65
+Gaming Mouse RGB,Accessories,18.00,35.00,30
+Gaming Headset,Audio,25.00,50.00,20
+PlayStation 5 Console,Gaming,450.00,600.00,3
+PS5 Wireless Controller,Gaming,50.00,80.00,12
+Xbox Series S Console,Gaming,240.00,320.00,4
+Nintendo Switch,Gaming,260.00,340.00,5
+Smart TV 43" Samsung,TV,280.00,390.00,6
+Smart TV 55" LG,TV,420.00,580.00,4
+Android TV Box,TV,30.00,55.00,18
+Laptop Cooling Pad,Accessories,10.00,22.00,25
+Bluetooth Keyboard,Accessories,20.00,40.00,15
+Wireless Earbuds Generic,Audio,12.00,30.00,40
+Portable SSD 500GB,Storage,55.00,90.00,9
+Printer HP DeskJet 2720,Printer,65.00,110.00,7
+Epson Ink Cartridge,Printer,12.00,28.00,34
+Smart Plug WiFi,Smart Home,10.00,22.00,25
+Security Camera WiFi,Smart Home,35.00,70.00,12
+Smart Doorbell Camera,Smart Home,60.00,110.00,8

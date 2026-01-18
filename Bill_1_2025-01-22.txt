@@ -1,0 +1,5 @@
+Bill Number: 1
+Date: 2025-01-22T23:03:39.060904
+Items Purchased:
+- cd (Qty: 2, Price: $30.00)
+Total Amount: $60.00

@@ -1,0 +1,6 @@
+Bill Number: 1
+Date: 2025-01-26T19:42:05.882194
+Items:
+Logitech Wireless Mouse (Qty: 2, Price: $25.00)
+Logitech Mechanical Keyboard (Qty: 1, Price: $90.00)
+Total Amount: $140.00

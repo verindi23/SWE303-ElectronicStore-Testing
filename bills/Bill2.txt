@@ -1,0 +1,6 @@
+Bill Number: 2
+Date: 2025-01-24T14:18:32.541210
+Items:
+Samsung Galaxy A14 (Qty: 1, Price: $220.00)
+Samsung Fast Charger (Qty: 1, Price: $30.00)
+Total Amount: $250.00

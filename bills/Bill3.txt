@@ -1,0 +1,6 @@
+Bill Number: 3
+Date: 2025-01-29T11:06:44.193876
+Items:
+HP Pavilion 15 (Qty: 1, Price: $680.00)
+Laptop Cooling Pad (Qty: 1, Price: $22.00)
+Total Amount: $702.00
